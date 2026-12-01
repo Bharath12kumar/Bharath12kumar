@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Bharath Kumar</h1>
 
 <h3 align="center">
-Aspiring Data Engineer | SQL | Python | Airflow | ETL
+Aspiring Data Engineer | SQL | Python | Airflow | Spark | ETL
 </h3>
 
 ---
